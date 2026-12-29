@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+pyngrok
+transformers==4.52.4
+accelerate
+bitsandbytes
+youtube-transcript-api
+sentence-transformers
+faiss-cpu
+langchain-text-splitters
+PyPDF2
