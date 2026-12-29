@@ -105,7 +105,7 @@ streamlit run app.py
 # 📁 Project Structure
 
 ```text
-youtube-study-kit/
+edrak-tips-hindawi-llms/
 ├── kaggle_backend.ipynb     # Full AI backend (Transcript, RAG, LLM, FastAPI + ngrok)
 ├── app.py                   # Lightweight Streamlit frontend (Midnight Library theme)
 ├── favicon.png              # Custom centered graduation-cap favicon
@@ -117,7 +117,6 @@ youtube-study-kit/
 ├── requirements.txt         # Local UI dependencies (streamlit, requests, python-dotenv)
 ├── requirements-kaggle.txt  # Reference list of Kaggle backend dependencies
 ├── .env.example             # Optional environment variables template
-├── .gitignore
 └── README.md
 ```
 
